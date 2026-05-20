@@ -19,7 +19,7 @@
     "@formepdf/react": "0.7.13",
     "@formepdf/core": "0.7.13",
     "@formepdf/templates": "0.7.13",
-    "esbuild": "^0.24.0",
+    "esbuild": "^0.28.0",
     "zod": "^3.24.0"
   },
   "devDependencies": {
