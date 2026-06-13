@@ -19,7 +19,7 @@
   "dependencies": {
     "@formepdf/core": "0.7.13",
     "@formepdf/react": "0.7.13",
-    "esbuild": "^0.24.0"
+    "esbuild": "^0.28.1"
   },
   "peerDependencies": {
     "react": "^18 || ^19"
@@ -29,7 +29,7 @@
     "@types/react": "^19.0.0",
     "react": "^19.0.0",
     "typescript": "^5.7.0",
-    "vitest": "^3.0.0"
+    "vitest": "^4.1.8"
   },
   "files": [
     "dist"
