@@ -23,9 +23,9 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "react": "^19.0.0",
-    "hono": "^4.0.0",
+    "hono": "^4.12.21",
     "typescript": "^5.7.0",
-    "vitest": "^3.0.0"
+    "vitest": "^4.1.8"
   },
   "license": "MIT",
   "repository": {
